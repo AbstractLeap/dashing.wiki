@@ -5,5 +5,5 @@ The following sections detail how to perform the various functions:
 
 * [Configuration Basics](Configuration-Basics) - how to add entities to your domain and some common modifications
 * [Seeding](Seeding) - how to add default data to your database
-* [Conventions](Conventions) - what Conventions are there and how to override
+* [Conventions](Configuration-Conventions) - what Conventions are there and how to override
 * [Indexes](Indexes) - how to add Indexes
