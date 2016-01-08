@@ -30,7 +30,7 @@ Note, that this runs the Seeder, see next.
 Just run the Seeder
 ----------------------
 
-Seeding allows you to generate initial data. See [Seeding](../configuration/seeding.html) for more details.
+Seeding allows you to generate initial data. See [Seeding](Seeding) for more details.
 
     dbm -e -c dev-db.ini
 
