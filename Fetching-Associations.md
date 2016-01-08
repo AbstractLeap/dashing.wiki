@@ -1,5 +1,3 @@
-Fetching Associations
-=================
 We've made a (semi-) conscious decision in Dashing to only enable fetching of relations through
  eager fetching - there is no support for Lazy fetching (we think it leads to lazy coding
  and unobvious performance issues such as n+1)
