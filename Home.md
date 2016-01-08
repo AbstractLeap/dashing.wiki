@@ -31,6 +31,10 @@ Documentation
 Getting Started
 =================
 
+Install the package via Nuget:
+
+    Install-Package Dashing
+
 Dashing is code first so simply create your domain models using POCOs e.g.
 
 	class Blog {
