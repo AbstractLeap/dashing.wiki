@@ -1,4 +1,4 @@
-(As you'll have seen in the [Intro](../index.html)) the dbm tool, which is included via Nuget, allows you to update your database
+(As you'll have seen in the [Intro](./)) the dbm tool, which is included via Nuget, allows you to update your database
 schema in line with changes to your code.
 
 !!! WARNING !!!
