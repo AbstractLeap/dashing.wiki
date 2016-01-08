@@ -21,6 +21,13 @@ Features
 * Multiple Database Support (SQL Server/MySql right now)
 * Async Support
 
+Documentation 
+------------------
+
+[Queries](Queries) - Getting data in to and out of a database   
+[Configuration](Configuration) - Configuring your entities and their representation in the database  
+[Tools](Tools) - Tools for migrating schemas and testing
+
 Getting Started
 =================
 
