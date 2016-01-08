@@ -1,4 +1,4 @@
-Getting data out of your database is done using an [ISession](sessions.html) and, mostly,
+Getting data out of your database is done using an [ISession](Sessions) and, mostly,
  the methods named GetAsync and Query. GetAsync is used for fetching
 entities by Id while Query is a more general purpose method allowing you to build up your
  queries and then fetch the results.
