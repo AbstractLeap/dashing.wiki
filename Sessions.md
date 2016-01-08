@@ -1,4 +1,4 @@
-The [IConfiguration](../configuration/index.html) and ISession interfaces are the main entry points for 
+The IConfiguration and ISession interfaces are the main entry points for 
 Dashing. As mentioned your IConfiguration essentially details how your domain model is mapped 
 (and you usually have just one of these) while your ISession is a lightweight object that you 
 use to actually perform queries. 
