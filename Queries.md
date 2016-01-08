@@ -2,11 +2,11 @@ Dashing attempts to provide an intuitive api for performing most of the common s
 
 The following sections detail how to perform the various functions:
 
-* [Sessions](sessions) - how to set up a session
-* [Getting data out](selecting) - how to SELECT data
-* [Saving and deleting entities](cud) - how to INSERT, UPDATE, DELETE
-* [Fetching associations](fetching) - how to load related entities
-* [Bulk queries](bulk) - how to perform bulk updates/deletes
-* [Dapper](dapper) - how to revert to using Dapper
-* [Async/sync support](async) - async and sync apis
-* [Performance](performance) - how does Dashing perform?
+* [Sessions](Sessions) - how to set up a connection to the database
+* [Getting data out](Selecting-Data) - how to SELECT data
+* [Saving and deleting entities](Saving-And-Deleting) - how to INSERT, UPDATE, DELETE
+* [Fetching associations](Fetching-Associations) - how to eagerly load related entities
+* [Bulk queries](Bulk-Queries) - how to perform bulk updates/deletes
+* [Dapper](Dapper) - how to revert to using Dapper
+* [Async/sync support](Async-Support) - async and sync apis
+* [Performance](Performance) - how does Dashing perform?
