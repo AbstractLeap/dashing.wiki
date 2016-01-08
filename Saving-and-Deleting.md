@@ -1,4 +1,4 @@
-This section refers to the saving and deleting of entities. For bulk updates and deletes see the page on [Bulk Queries](bulk.html).
+This section refers to the saving and deleting of entities. For bulk updates and deletes see the page on [Bulk Queries](Bulk-Queries).
 Bulk queries can also be used to update and delete entities but without the cost of selecting the entity from the database in the first place.
 
 Saving New Entities
@@ -47,4 +47,4 @@ Deleting an entity is as simple as fetching the entity and then deleting it.
 	}
 	
 If you don't need to get the entity in order to delete it (which, let's be honest, seems slightly non-performant)
-please refer to the [Bulk Queries](bulk.html) on how to execute a delete statement in a strongly typed way.
+please refer to the [Bulk Queries](Bulk-Queries) on how to execute a delete statement in a strongly typed way.
