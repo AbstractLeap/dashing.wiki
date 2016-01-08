@@ -15,7 +15,7 @@ Regardless of what you're seeding you simply need to implement ISeeder in your c
     }
 
 In general, you'll want to make sure that this method is idempotent i.e. if you create some data in here it's not created
-every time Seed is called. This function is called by the [dbm](../tools/dbm.html) tool every time
+every time Seed is called. This function is called by the [dbm](Dbm) tool every time
 the database is migrated.
 
 You may want to make use of the `InsertOrUpdate<T>` method on the ISession
