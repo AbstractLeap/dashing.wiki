@@ -1,1 +1,3 @@
-* [Queries](queries)
+[Queries](Queries)
+[Configuration](Configuration)
+[Tools](Tools)
