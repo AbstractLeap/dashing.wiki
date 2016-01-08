@@ -60,7 +60,7 @@ Take and Skip allow you to return paged results or just the top N results from a
 
 Dashing (or us at least*) only believe in providing Eager loading of associations out of the box.
 So, if you would like to access properties on related entities in your queries you must Fetch() them explicitly. 
-This is described in more detail on the [fetching](fetching.html) page.
+This is described in more detail on the [Fetching Associations](Fetching-Associations) page.
 
 ### Including/Excluding columns
 
