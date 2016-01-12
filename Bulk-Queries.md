@@ -12,6 +12,13 @@ Updating all rows:
 
     await session.UpdateAllAsync<Post>(p => p.IsNew = false);
 
+You can also update more than 1 thing at a time:
+
+    await session.UpdateAsync<Post>(p => {
+        p.IsNew = false;
+        p.IsArchived = true;
+    }, p => p.CreatedDate < DateTime.UtcNow);
+
 You'll notice that we've separated out these two functions so that it's a little harder to accidentally update all of the rows in a table.
 
 In both cases though it's worth understanding how this is implemented and what, therefore, are it's limitations.
