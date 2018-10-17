@@ -1,3 +1,6 @@
+# NOTE: The Wiki contains documentation for version 1. For version 2 documentation go [here](http://polylytics.github.io/dashing/)
+
+
 Intro
 =================
 
